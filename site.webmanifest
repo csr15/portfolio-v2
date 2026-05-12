@@ -1,0 +1,28 @@
+{
+  "name": "Ragul CS — Senior Full-Stack Developer",
+  "short_name": "Ragul CS",
+  "description": "Portfolio of Ragul CS — Senior Full-Stack Developer specialising in React, Node.js, and system design.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0C0B0A",
+  "theme_color": "#C8A96E",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/assets/favicon-16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
