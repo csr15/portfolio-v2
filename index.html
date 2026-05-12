@@ -1028,7 +1028,7 @@
 
     <div class="hero-actions anim anim-up" style="--anim-delay:0.42s">
       <a href="#projects" class="btn-primary">view work</a>
-      <a href="/assets/Ragul_CS_Senior_Frontend_Engineer.pdf" download class="btn-primary">Resume ↓</a>
+      <a href="/assets/Resume.pdf" download class="btn-primary">Resume ↓</a>
       <a href="https://github.com/csr15" target="_blank" class="btn-ghost">github</a>
     </div>
 
@@ -1223,13 +1223,13 @@
           </svg>
         </div>
         <div class="proj-name">GitHub PR Review Agent</div>
-        <p class="proj-desc">AI-powered pull request review agent built on the Anthropic API and the GitHub API. Parses diff structure, generates contextual inline review comments, and demonstrates a full agentic developer workflow end-to-end.</p>
+        <p class="proj-desc">Express webhook service that listens for GitHub pull request events and posts inline review comments back to the PR. LLM provider adapter pattern (Anthropic Claude and OpenAI, swappable via cong), preight PR size classication and le ltering before LLM calls, di chunking for larger PRs, and defensive JSON parsing with safe fallback. Severity-based review verdict (blocker triggers REQUEST_CHANGES, otherwise COMMENT) and in-memory commit SHA idempotency. Jest coverage on parser, preight, and runner.</p>
         <div class="proj-stack">
           <span class="stack-tag">Node.js</span><span class="stack-tag">TypeScript</span>
           <span class="stack-tag">Anthropic API</span><span class="stack-tag">GitHub API</span>
         </div>
         <div class="proj-actions">
-          <a href="https://github.com/csr15" target="_blank" class="proj-link">github profile</a>
+          <a href="https://github.com/csr15/pr-review-agent" target="_blank" class="proj-link">github profile</a>
         </div>
       </div>
       <div class="proj-card anim anim-scale" style="--anim-delay:0.1s">
